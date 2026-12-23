@@ -1,6 +1,6 @@
-# Free Forex EA: Install and Test One on MT5
+# Free Forex EA Download for MT4 and MT5
 
-A forex EA (Expert Advisor) is a robot that trades for you inside MetaTrader. This guide shows you where to get a free forex EA, how to install it on MT5, and how to test it on a demo account with virtual money.
+A forex EA (Expert Advisor) is a robot that trades for you inside MetaTrader. Here you can download free forex EAs, learn how to install an EA, and test it on a demo account with virtual money.
 
 <a href="https://provenbinarybot.com/Bot"><img src="images/create-free-deriv-account.svg" alt="Create a free Deriv account" width="340"></a> <a href="https://provenbinarybot.com/ZeroSpread"><img src="images/open-ic-markets-account.svg" alt="Open an IC Markets account" width="340"></a>
 
@@ -8,12 +8,22 @@ A forex EA (Expert Advisor) is a robot that trades for you inside MetaTrader. Th
 
 ## How to start
 
-1. Open an account with a broker that has MT5: **[Deriv](https://provenbinarybot.com/Bot)** or **[IC Markets](https://provenbinarybot.com/ZeroSpread)**.
-2. In your broker account, add a **demo** MT5 account and choose a password for it.
-3. Install MetaTrader 5 on your computer and log in with the account number, password and server name from your broker.
+1. Open an account with a broker: **[Deriv](https://provenbinarybot.com/Bot)** or **[IC Markets](https://provenbinarybot.com/ZeroSpread)**.
+2. In your broker account, add a **demo** MT4 or MT5 account and choose a password for it.
+3. Install the same MetaTrader version on your computer and log in with the account number, password and server name from your broker.
 4. Add a free EA to a chart and test it with virtual money.
 
-## Free EAs to start with
+## Free forex EAs in this repository
+
+**[Open the forex-eas folder](forex-eas)** to see all the EAs. To download everything, press the green **Code** button at the top of this page and choose **Download ZIP**.
+
+- Files that end in **.ex4** are for **MT4**. Almost all the EAs here are for MT4, so you need a broker that has MT4, such as [IC Markets](https://provenbinarybot.com/ZeroSpread).
+- Files that end in **.ex5** are for **MT5**. There is one: PerfectScore, in the Perfect Profits folder.
+- Files that end in **.set** are settings. Load them in the EA's **Inputs** window.
+
+The EAs come without their code, so you cannot see what they do. Test them on a demo account first.
+
+## Free EAs that come with MT5
 
 These come with MetaTrader 5, so you have nothing to download. In MT5, open **Navigator > Expert Advisors**.
 
@@ -28,10 +38,10 @@ They are examples for learning, not ready-made ways to make money.
 
 Want more? The [MQL5 Code Base](https://www.mql5.com/en/code/mt5/experts) has free EAs with open code, so you can see what each one does.
 
-## How to install a forex EA on MT5
+## How to install a forex EA on MT4 or MT5
 
-1. In MT5, open **File > Open Data Folder**.
-2. Open **MQL5 > Experts** and copy your EA file there. MT5 uses files that end in **.ex5** or **.mq5**.
+1. In MT4 or MT5, open **File > Open Data Folder**.
+2. Open **MQL5 > Experts** and copy your EA file there. MT5 uses files that end in **.ex5** or **.mq5**. In MT4 the steps are the same, but the folder is **MQL4 > Experts** and the button is called **AutoTrading**.
 3. In the Navigator, right-click **Expert Advisors** and choose **Refresh**.
 4. Drag the EA onto a chart and check its settings.
 5. Tick **Allow Algo Trading**, press **OK**, then turn on the **Algo Trading** button at the top.
